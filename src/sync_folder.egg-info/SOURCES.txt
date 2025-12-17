@@ -1,0 +1,9 @@
+pyproject.toml
+src/sync_folder/__init__.py
+src/sync_folder/sync_folder.py
+src/sync_folder.egg-info/PKG-INFO
+src/sync_folder.egg-info/SOURCES.txt
+src/sync_folder.egg-info/dependency_links.txt
+src/sync_folder.egg-info/requires.txt
+src/sync_folder.egg-info/top_level.txt
+tests/test_sync_folder.py
